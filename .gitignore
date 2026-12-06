@@ -1,0 +1,35 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Testing and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Machine learning artifacts (track only active production artifacts)
+models/*.pkl
+models/*.joblib
+models/backups/
+!models/placement_model.joblib
+!models/model_evaluation.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

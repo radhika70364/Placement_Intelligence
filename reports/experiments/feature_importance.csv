@@ -1,0 +1,12 @@
+Feature,Coefficient,Absolute Importance,Direction,Relative Importance (%)
+backlogs,-0.5110394181086816,0.5110394181086816,Lower predicted probability of Placed,20.549905828868997
+cgpa,0.46817082415821615,0.46817082415821615,Higher predicted probability of Placed,18.826074872817895
+aptitude_score,0.3486387507713768,0.3486387507713768,Higher predicted probability of Placed,14.019453769655524
+communication_score,0.19044563964442768,0.19044563964442768,Higher predicted probability of Placed,7.658195868130477
+internship_count,0.19026763242200576,0.19026763242200576,Higher predicted probability of Placed,7.651037845621827
+certification_count,0.16732458073605364,0.16732458073605364,Higher predicted probability of Placed,6.728452356388741
+project_count,0.16139271928908483,0.16139271928908483,Higher predicted probability of Placed,6.489920474491553
+total_internship_months,0.14806333531226507,0.14806333531226507,Higher predicted probability of Placed,5.953919579503394
+advanced_project_count,0.13848449735840512,0.13848449735840512,Higher predicted probability of Placed,5.568735558610595
+skill_count,0.12333570310392836,0.12333570310392836,Higher predicted probability of Placed,4.9595725775972515
+advanced_skill_count,0.03965811552546792,0.03965811552546792,Higher predicted probability of Placed,1.5947312683137396

@@ -1,0 +1,25 @@
+[theme]
+primaryColor = "#1D4ED8"
+font = "sans serif"
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+
+[theme.light]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+
+[theme.dark]
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111C2E"
+textColor = "#E2E8F0"
+primaryColor = "#1D4ED8"
+borderColor = "#334155"
+codeBackgroundColor = "#0F172A"
+codeTextColor = "#E2E8F0"
+linkColor = "#93C5FD"
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "viewer"
