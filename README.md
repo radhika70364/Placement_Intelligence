@@ -14,6 +14,10 @@ The **Placement Intelligence System** integrates a relational MySQL database, a 
 - Identify role-specific skill gaps weighted by industry skill importance.
 - Inspect unbiased test-set evaluation metrics, ROC curves, confusion matrices, and feature importance.
 
+  
+## Dashboard Overview
+<img width="1285" height="722" alt="dashboard_preview" src="https://github.com/user-attachments/assets/bbe3d5bc-fc61-4b37-baed-b61d4c9eabde" />
+
 ---
 
 ## 2. Problem Statement
